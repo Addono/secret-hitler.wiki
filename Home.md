@@ -21,7 +21,7 @@ Will give a SH instance accessible at [http://localhost:8080](http://localhot:80
 ## With SSL
 To deploy a secure version using SSL we will need certificates. You can create self-signed certificates by running the following command:
 ```bash
-openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout certs/privkey.key -out certs/cert.crt
+openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout certs/privkey.key -out certs/fullchain.pem
 ```
 Self-signed certificates will show up as a warning in the browser*. Alternatively you can also supply your own certificates.
 
